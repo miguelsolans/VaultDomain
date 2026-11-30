@@ -82,6 +82,8 @@ public struct Reimbursement {
     
     public var amount: Decimal
     
+    public let title: String
+    
     public let notes: String
     
     public let status: ReimbursementStatus
@@ -99,6 +101,7 @@ public struct Reimbursement {
     public init(
         id: UUID,
         amount: Decimal,
+        title: String = "",
         notes: String = "",
         status: ReimbursementStatus,
         sourceVault: Vault,
@@ -107,6 +110,7 @@ public struct Reimbursement {
     ) {
         self.id = id
         self.amount = amount
+        self.title = title
         self.notes = notes
         self.status = status
         self.sourceVault = sourceVault
