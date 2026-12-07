@@ -27,7 +27,7 @@ public struct FinancialOverview {
     
     public let periodComparison: PeriodComparison
     
-    public let monthlySavings: [MonthlySavings]
+    public let monthlySavings: [MonthlyOverview]
     
     public init(
         period: AnalyticsPeriod,
@@ -36,7 +36,7 @@ public struct FinancialOverview {
         spending: Spending,
         categories: CategoriesBreakdown,
         periodComparison: PeriodComparison,
-        monthlySavings: [MonthlySavings]
+        monthlySavings: [MonthlyOverview]
     ) {
         self.period = period
         self.balance = balance

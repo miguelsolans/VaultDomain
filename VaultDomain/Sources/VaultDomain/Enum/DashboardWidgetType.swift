@@ -27,5 +27,7 @@ public enum DashboardWidgetType: Int16, Decodable {
     
     case spendingBreakdown = 8
     
+    case savingsOverTime = 9
+    
     case unknown
 }
