@@ -8,7 +8,7 @@
 import Foundation
 
 public enum Interval: Int, CaseIterable {
-    case yearly = 0
+    case monthly = 0
     
-    case monthly
+    case yearly = 1
 }
